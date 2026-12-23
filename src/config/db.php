@@ -1,6 +1,6 @@
 <?php
 
-$host = "localhost";
+$host = "mysql";
 $db_name = "skillhub_db";
 $user = "root";
 $password = "abde";
