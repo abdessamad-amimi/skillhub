@@ -15,30 +15,41 @@ class FormationValidator
 
     private function condition($value , $regex)
     {
-        return !isset($value) || !preg_match($regex, $value);
+        return gettype($value) != "string" || !isset($value) || !preg_match($regex, $value);
     }
 
     public function validateIntitule($value)
     {
-        if ($this->condition($value , $this->pattern->name)) return "Entrer un intitule valid";
+        if ($this->condition($value , $this->pattern->name)) 
+            return "Entrer un intitule valid";
         return true;
     }
 
     public function validateDuree($value)
     {
-        if ($this->condition($value , $this->pattern->int) || (int) $value <= 0) return "Entrer une durée valide";
+        if ($this->condition($value , $this->pattern->int) || (int) $value <= 0) 
+            return "Entrer une durée valide";
         return true;
     }
 
     public function validatePrice($value)
     {
-        if ($this->condition($value , $this->pattern->price) || (float) $value <= 0) return "Entrer un prix valid";
+        if ($this->condition($value , $this->pattern->price) || (float) $value <= 0) 
+            return "Entrer un prix valid";
         return true;
     }
 
     public function validatePlaces($value)
     {
-        if ($this->condition($value , $this->pattern->int) || (int) $value <= 0) return "Entrer un nombre des places valid";
+        if ($this->condition($value , $this->pattern->int) || (int) $value <= 0)
+            return "Entrer un nombre des places valid";
+        return true;
+    }
+
+    public function validatorSelects($select , $message)
+    {
+        if(!isset($select) || $select = "")
+            return $message;
         return true;
     }
 }

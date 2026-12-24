@@ -4,6 +4,8 @@ include_once __DIR__ . "/../models/Formation.php";
 require_once __DIR__ . '/../models/Formateur.php';
 require_once __DIR__ . '/../models/Categorie.php';
 
+require_once __DIR__ . '/../validators/FormationValidator.php';
+
 $isAdded = false;
 $error = false;
 
@@ -48,6 +50,11 @@ class FormationController
             $date_debut = filter_input(INPUT_POST , 'date_debut');
             $places = filter_input(INPUT_POST , 'places');
             $image = filter_input(INPUT_POST , 'image');
+
+            $validators = new FormationValidator();
+
+            
+
         }
     }
 }

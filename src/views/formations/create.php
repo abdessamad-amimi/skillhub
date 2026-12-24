@@ -63,6 +63,7 @@ include_once __DIR__ . "/../layouts/header.php";
     <div class="flex flex-col gap-1.5">
         <label for="statut" class="label">Statut</label>
         <select id="statut" name="statut" required class="input">
+            <option value="">-- Choisir --</option>
             <option>Disponible</option>
             <option>Complet</option>
             <option>Annulé</option>
