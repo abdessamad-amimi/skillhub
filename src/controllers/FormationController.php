@@ -53,7 +53,27 @@ class FormationController
 
             $validators = new FormationValidator();
 
+            if($validators->validateIntitule($intitule) !== true) $errors[] = $validators->validateIntitule($intitule);
+            if($validators->validateDescription($description) !== true) $errors[] = $validators->validateDescription($description);
+            if($validators->validateDuree($duree) !== true) $errors[] = $validators->validateDuree($duree);
+            if($validators->validatePrice($prix) !== true) $errors[] = $validators->validatePrice($prix);
+            if($validators->validatePlaces($places) !== true) $errors[] = $validators->validatePlaces($places);
+
+            if($validators->validatorSelects($categorie, "Entrer une categorie valide") !== true) 
+                $errors[] = $validators->validatorSelects($categorie, "Entrer une categorie valide");
+
+            if($validators->validatorSelects($categorie, "Entrer une categorie valide") !== true) 
+                $errors[] = $validators->validatorSelects($categorie, "Entrer une categorie valide");
+
+            if($validators->validatorSelects($categorie, "Entrer une categorie valide") !== true) 
+                $errors[] = $validators->validatorSelects($categorie, "Entrer une categorie valide");
+
+            if($validators->validatorSelects($categorie, "Entrer une categorie valide") !== true) 
+                $errors[] = $validators->validatorSelects($categorie, "Entrer une categorie valide");
             
+            if($validators->validateIntitule($intitule) !== true) $errors[] = $validators->validateIntitule($intitule);
+            if($validators->validateIntitule($intitule) !== true) $errors[] = $validators->validateIntitule($intitule);
+            if($validators->validateIntitule($intitule) !== true) $errors[] = $validators->validateIntitule($intitule);
 
         }
     }

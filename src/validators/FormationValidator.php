@@ -25,6 +25,13 @@ class FormationValidator
         return true;
     }
 
+    public function validateDescription($value)
+    {
+        if (!isset($value)) 
+            return "Entrer une description valide";
+        return true;
+    }
+
     public function validateDuree($value)
     {
         if ($this->condition($value , $this->pattern->int) || (int) $value <= 0) 
