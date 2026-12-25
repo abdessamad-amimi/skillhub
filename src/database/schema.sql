@@ -22,7 +22,7 @@ CREATE TABLE formations (
     categorie_id INT NOT NULL,
     formateur_id INT NOT NULL,
 
-    niveau ENUM('Débutant', 'Intermédiaire', 'Avancé') NOT NULL,
+    niveau ENUM('Debutant', 'Intermediaire', 'Avance') NOT NULL,
 
     duree INT UNSIGNED NOT NULL,
     prix DECIMAL(10,2) NOT NULL,
@@ -32,7 +32,7 @@ CREATE TABLE formations (
 
     image VARCHAR(2048) NOT NULL,
 
-    statut ENUM('Disponible', 'Complet', 'Annulé')
+    statut ENUM('Disponible', 'Complet', 'Annule')
         NOT NULL DEFAULT 'Disponible',
 
     date_creation TIMESTAMP DEFAULT CURRENT_TIMESTAMP,

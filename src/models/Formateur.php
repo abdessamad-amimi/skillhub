@@ -20,6 +20,12 @@ class Formateur {
         return $stmt->fetch();
     }
 
+    public function getFormateurByName($name){
+        $stmt = $this->pdo->prepare("SELECT * FROM formateurs WHERE nom = :nom");
+        $stmt->execute(['nom' => $name]);
+        return $stmt->fetch();
+    }
+
     public function addFormateur(string $nom){
         $stmt = $this->pdo->prepare("INSERT INTO formateurs(nom) VALUES (:nom)");
         $stmt->execute(['nom' => $nom]);

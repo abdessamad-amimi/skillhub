@@ -14,9 +14,15 @@ class Categorie {
         return $stmt->fetchAll();
     }
 
-    public function getCategorie($id){
+    public function getCategorie(int $id){
         $stmt = $this->pdo->prepare("SELECT * FROM categories WHERE id = :id");
         $stmt->execute(['id' => $id]);
+        return $stmt->fetch();
+    }
+
+    public function getCategorieByName($name){
+        $stmt = $this->pdo->prepare("SELECT * FROM categories WHERE nom = :nom");
+        $stmt->execute(['nom' => $name]);
         return $stmt->fetch();
     }
 

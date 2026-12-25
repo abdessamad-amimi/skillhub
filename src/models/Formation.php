@@ -17,9 +17,10 @@ class Formation {
     }
 
     public function getAllFormations() {
-        $stmt = $this->pdo->query("SELECT fn.*, c.nom AS categorie_name, f.nom AS formateur_name FROM formations fn 
-            JOIN categories c ON c.id = fn.id
-            JOIN formateurs f ON f.id = fn.id");
+        $stmt = $this->pdo->prepare("SELECT fn.*, c.nom AS categorie_name, f.nom AS formateur_name FROM formations fn 
+            JOIN categories c ON c.id = fn.categorie_id
+            JOIN formateurs f ON f.id = fn.formateur_id");
+        $stmt->execute();
         return $stmt->fetchAll();
     }
 

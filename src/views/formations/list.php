@@ -59,7 +59,7 @@ include_once __DIR__ . "/../layouts/header.php";
             <div class="flex gap-2 border-t border-gray-100 px-4 py-3">
                 <a href="edit.php?id=<?= htmlspecialchars($f->id) ?>" class="btn btn-light flex-1">Modifier</a>
 
-                <form method="post" action="delete.php?id=<?= htmlspecialchars($f->id) ?>" class="flex flex-1"
+                <form method="post" action="index.php?action=edit&id=<?= htmlspecialchars($f->id) ?>" class="flex flex-1"
                     onsubmit="return confirm('Voulez-vous vraiment supprimer cette formation ?');">
                     <input type="hidden" name="id" value="1">
                     <button type="submit" class="btn btn-danger w-full">Supprimer</button>
