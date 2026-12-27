@@ -4,7 +4,7 @@ require_once __DIR__ . "/../config/db.php";
 class Categorie {
     private $pdo;
 
-    public function __construct($pdo){
+    public function __construct(PDO $pdo){
         $this->pdo = $pdo;
     }
 

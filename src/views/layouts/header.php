@@ -40,8 +40,8 @@
             </a>
             <nav aria-label="Navigation principale" class="flex items-center gap-4">
                 <a href="index.php" class="font-medium hover:text-indigo-600">Catalogue</a>
-                <a href="index.php" class="font-medium hover:text-indigo-600">Formateurs</a>
-                <a href="index.php" class="font-medium hover:text-indigo-600">Categorie</a>
+                <a href="index.php?page=formateurs" class="font-medium hover:text-indigo-600">Formateurs</a>
+                <a href="index.php?page=categories" class="font-medium hover:text-indigo-600">Categorie</a>
             </nav>
         </div>
     </header>

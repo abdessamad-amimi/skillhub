@@ -1,5 +1,5 @@
 INSERT INTO categories (nom) VALUES
-('Développement Web'),
+('Developpement Web'),
 ('Design'),
 ('Marketing Digital'),
 ('Data'),
@@ -27,9 +27,9 @@ INSERT INTO formations (
 
 (
     'PHP et MySQL',
-    'Apprendre le développement Backend avec PHP et MySQL.',
+    'Apprendre le developpement Backend avec PHP et MySQL.',
     1, 1,
-    'Débutant',
+    'Debutant',
     40,
     2500,
     '2027-01-10',
@@ -39,10 +39,10 @@ INSERT INTO formations (
 ),
 
 (
-    'Laravel avancé',
-    'Développer des applications web avec Laravel.',
+    'Laravel avance',
+    'Developper des applications web avec Laravel.',
     1, 3,
-    'Avancé',
+    'Avance',
     50,
     3500,
     '2027-01-15',
@@ -53,9 +53,9 @@ INSERT INTO formations (
 
 (
     'UI/UX Design',
-    'Découvrir les principes du design et de lexpérience utilisateur.',
+    'Decouvrir les principes du design et de lexperience utilisateur.',
     2, 2,
-    'Débutant',
+    'Debutant',
     30,
     1800,
     '2027-01-20',
@@ -66,9 +66,9 @@ INSERT INTO formations (
 
 (
     'Digital Marketing',
-    'Maîtriser les stratégies du marketing digital.',
+    'Maîtriser les strategies du marketing digital.',
     3, 4,
-    'Intermédiaire',
+    'Intermediaire',
     35,
     2200,
     '2027-02-01',
@@ -79,9 +79,9 @@ INSERT INTO formations (
 
 (
     'Data Analysis avec Python',
-    'Analyser et visualiser des données avec Python.',
+    'Analyser et visualiser des donnees avec Python.',
     4, 1,
-    'Intermédiaire',
+    'Intermediaire',
     45,
     3000,
     '2027-02-10',
@@ -92,9 +92,9 @@ INSERT INTO formations (
 
 (
     'Leadership et Management',
-    'Développer les compétences de leadership.',
+    'Developper les competences de leadership.',
     5, 4,
-    'Avancé',
+    'Avance',
     20,
     1500,
     '2027-02-15',

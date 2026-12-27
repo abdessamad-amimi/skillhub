@@ -22,7 +22,7 @@ include_once __DIR__ . "/../layouts/header.php";
 </div>
 <?php } ?>
 
-<form method="post" action="index.php?action=store" novalidate
+<form method="post" action="index.php?action=update&id=<?= htmlspecialchars($old['id']) ?>" novalidate
     class="grid gap-4 rounded-xl bg-white p-4 shadow sm:grid-cols-2 sm:p-6">
 
     <div class="flex flex-col gap-1.5 sm:col-span-2">
@@ -67,20 +67,20 @@ include_once __DIR__ . "/../layouts/header.php";
         <label for="statut" class="label">Statut</label>
         <select id="statut" name="statut" required class="input">
             <option value="">-- Choisir --</option>
-            <option value="Disponible" <?= ($old['niveau'] ?? '') === 'Disponible' ? 'selected' : '' ?>>Disponible</option>
-            <option value="Complet" <?= ($old['niveau'] ?? '') === 'Complet' ? 'selected' : '' ?>>Complet</option>
-            <option value="Annule" <?= ($old['niveau'] ?? '') === 'Annulé' ? 'selected' : '' ?>>Annulé</option>
+            <option value="Disponible" <?= ($old['statut'] ?? '') === 'Disponible' ? 'selected' : '' ?>>Disponible</option>
+            <option value="Complet" <?= ($old['statut'] ?? '') === 'Complet' ? 'selected' : '' ?>>Complet</option>
+            <option value="Annule" <?= ($old['statut'] ?? '') === 'Annule' ? 'selected' : '' ?>>Annulé</option>
         </select>
     </div>
 
     <div class="flex flex-col gap-1.5">
         <label for="duree" class="label">Durée (heures)</label>
-        <input type="number" id="duree" name="duree" min="1" step="1" required class="input" value="<?= $old['duree'] ?? '' ?>">
+        <input type="number" id="duree" name="duree" min="1" step="1" required class="input" value="<?= (int)$old['duree'] ?? '' ?>">
     </div>
 
     <div class="flex flex-col gap-1.5">
         <label for="prix" class="label">Prix (DH)</label>
-        <input type="number" id="prix" name="prix" min="0" step="0.01" required class="input" value="<?= $old['prix'] ?? '' ?>">
+        <input type="number" id="prix" name="prix" min="0" step="0.01" required class="input" value="<?= (int)$old['prix'] ?? '' ?>">
     </div>
 
     <div class="flex flex-col gap-1.5">
